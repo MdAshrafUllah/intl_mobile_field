@@ -1,0 +1,13 @@
+name: Pub Score Check
+on: [push, pull_request]
+
+jobs:
+  pana:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.50.3"
+      - run: dart pub global activate pana
+      - run: dart pub global run pana --no-warning

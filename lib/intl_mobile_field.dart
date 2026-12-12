@@ -2,13 +2,13 @@ library intl_mobile_field;
 
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl_mobile_field/countries.dart';
 import 'package:intl_mobile_field/country_picker_dialog.dart';
 import 'package:intl_mobile_field/flags_drop_down.dart';
 import 'package:intl_mobile_field/helpers.dart';
 import 'package:intl_mobile_field/mobile_number.dart';
+import 'package:material_ui/material_ui.dart';
 
 class IntlMobileField extends StatefulWidget {
   /// The TextFormField key.
