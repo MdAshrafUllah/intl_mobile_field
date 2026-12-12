@@ -1,4 +1,10 @@
-## [2.1.8] - Release 🚀
+## [2.2.0] - Release 🚀
+
+- **Breaking** The package now imports `package:material_ui/material_ui.dart` instead of `package:flutter/material.dart`, which Flutter 3.50 deprecates. `decoration` and the other Material types in the public API are now the `material_ui` types, so apps must be on `material_ui` too.
+- The example app uses `GlobalMaterialLocalizations.delegates` from `material_ui`.
+- Thanks to [@fahmih6](https://github.com/fahmih6)
+
+## [2.1.6] - Release
 
 - **New** Added support for **16 new languages**, expanding package localization to more users worldwide.
 
