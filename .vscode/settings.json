@@ -4,5 +4,6 @@
     "plaintext": false,
     "markdown": false,
     "scminput": false
-  }
+  },
+  "dart.flutterSdkPath": ".fvm/versions/3.50.3"
 }
